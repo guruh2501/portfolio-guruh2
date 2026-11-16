@@ -146,7 +146,7 @@ const Projects = () => {
                 {/* Links */}
                 <div className="flex items-center gap-4 pt-3 border-t dark:border-zinc-800/80 border-gray-100 mt-auto">
                   <a
-                    href="#"
+                    href="https://github.com/guruh2501/portfolio-guruh2"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-medium transition-colors duration-300 dark:text-gray-400 text-gray-600 dark:hover:text-white hover:text-black"
