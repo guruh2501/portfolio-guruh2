@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  font-family: "inter", sans-serif;
+}
+
+.dark {
+  color-schema: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
