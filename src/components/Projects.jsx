@@ -1,5 +1,6 @@
 import { useRef } from "react";
 import project1 from "../assets/project1.jpg";
+import project2 from "../assets/project2.jpg";
 
 import { ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
@@ -14,6 +15,17 @@ const Projects = () => {
       title: "Red Portfolio Website",
       desc: "A modern and responsive personal portfolio website featuring an interactive design and smooth user experience.",
       tags: ["React.js", "Tailwind CSS", "Vite"],
+      github: "https://github.com/guruh2501/portfolio-guruh2",
+      demo: "https://portfolio-guruh2.vercel.app",
+    },
+    {
+      id: 2,
+      image: project2,
+      title: "Computer Networking Lab",
+      desc: "An interactive learning platform documenting my hands-on experience in computer networking, featuring LAN simulations, network configurations, and practical networking tutorials.",
+      tags: ["React.js", "Tailwind CSS", "Vite"],
+      github: "https://github.com/guruh2501/portfolio-tkj",
+      demo: "https://portfolio-tkj.vercel.app/",
     },
   ];
 
@@ -146,7 +158,7 @@ const Projects = () => {
                 {/* Links */}
                 <div className="flex items-center gap-4 pt-3 border-t dark:border-zinc-800/80 border-gray-100 mt-auto">
                   <a
-                    href="https://github.com/guruh2501/portfolio-guruh2"
+                    href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-medium transition-colors duration-300 dark:text-gray-400 text-gray-600 dark:hover:text-white hover:text-black"
@@ -156,7 +168,7 @@ const Projects = () => {
                   </a>
 
                   <a
-                    href="#"
+                    href={project.demo}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-medium transition-colors duration-300 dark:text-gray-400 text-gray-600 dark:hover:text-white hover:text-black"
