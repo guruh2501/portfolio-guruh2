@@ -1,6 +1,7 @@
 import { useRef } from "react";
 import project1 from "../assets/project1.jpg";
 import project2 from "../assets/project2.jpg";
+import project3 from "../assets/project3.jpg";
 
 import { ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
@@ -26,6 +27,15 @@ const Projects = () => {
       tags: ["React.js", "Tailwind CSS", "Vite"],
       github: "https://github.com/guruh2501/portfolio-tkj",
       demo: "https://portfolio-tkj.vercel.app/",
+    },
+    {
+      id: 3,
+      image: project3,
+      title: "Work Experience Showcase",
+      desc: "A responsive personal website documenting my work experience across manufacturing, retail, and delivery services, featuring scroll animations, photo documentation, and a skills overview.",
+      tags: ["React.js", "Tailwind CSS", "Vite"],
+      github: "https://github.com/guruh2501/portfolio-kerja",
+      demo: "https://portfolio-kerja.vercel.app/",
     },
   ];
 
