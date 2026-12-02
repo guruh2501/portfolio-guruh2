@@ -26,16 +26,20 @@ const About = () => {
             </span>
           </h2>
           <p className="text-base lg:text-lg mb-8 leading-relaxed dark:text-gray-300 text-gray-700 max-w-xl">
-            Hi! I'm Guruh Guniawan, a passionate Frontend Developer with a
-            background in Information Technology. I enjoy creating modern,
-            responsive, and user-friendly websites with a focus on clean design
-            and great user experiences. <br /> <br /> I have experience working
-            with HTML, CSS, JavaScript, React, and Tailwind CSS. I also have a
-            good understanding of web development fundamentals and know how to
-            leverage AI tools effectively to improve my workflow and
-            problem-solving skills. <br />
-            <br /> I'm always eager to learn new technologies, improve my
-            skills, and build meaningful digital experiences.
+            Hi! I'm Guruh Guniawan, an Information Technology graduate who
+            enjoys building websites and exploring the world of web development.
+            I'm passionate about creating digital experiences that are
+            functional, responsive, and user-friendly. <br /> <br />
+            I'm continuously developing my skills in both Frontend and Backend
+            development, strengthening my logical thinking and problem-solving
+            abilities. I also leverage AI tools to support my learning process,
+            explore new ideas, and improve the way I approach development
+            challenges.
+            <br /> <br />
+            My goal is to become a Full-Stack Developer with the ability to
+            build complete web applications, from intuitive user interfaces to
+            reliable backend systems. I'm always eager to learn, experiment, and
+            grow through every project I build.
           </p>
           <div>
             <a href="#contact">
