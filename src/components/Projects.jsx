@@ -1,7 +1,8 @@
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import project1 from "../assets/project1.jpg";
 import project2 from "../assets/project2.jpg";
 import project3 from "../assets/project3.jpg";
+import project4 from "../assets/project4.png";
 
 import { ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
@@ -37,7 +38,42 @@ const Projects = () => {
       github: "https://github.com/guruh2501/portfolio-kerja",
       demo: "https://portfolio-kerja.vercel.app/",
     },
+    {
+      id: 4,
+      image: project4,
+      title: "Cinema Seat Booking Website",
+      desc: "An interactive cinema ticket booking website featuring a visual seat selection system, allowing users to choose available seats and experience a simple, user-friendly booking interface.",
+      tags: ["React.js", "Tailwind CSS", "Vite"],
+      imagePosition: "object-[center_70%]",
+      github: "https://github.com/guruh2501/bioskop-app",
+      demo: "https://bioskop-app-theta.vercel.app",
+    },
   ];
+
+  // infinite loop
+  const infiniteProjects = [...projectsData, ...projectsData, ...projectsData];
+
+  useEffect(() => {
+    const slider = scrollRef.current;
+
+    if (!slider) return;
+
+    slider.scrollLeft = slider.scrollWidth / 3;
+  }, []);
+
+  const handleInfiniteScroll = () => {
+    const slider = scrollRef.current;
+
+    if (!slider) return;
+
+    const oneSetWidth = slider.scrollWidth / 3;
+
+    if (slider.scrollLeft < oneSetWidth * 0.5) {
+      slider.scrollLeft += oneSetWidth;
+    } else if (slider.scrollLeft >= oneSetWidth * 1.5) {
+      slider.scrollLeft -= oneSetWidth;
+    }
+  };
 
   // Navigasi tombol
   const handleScroll = (direction) => {
@@ -98,9 +134,10 @@ const Projects = () => {
         {/* Horizontal Scroll */}
         <div
           ref={scrollRef}
+          onScroll={handleInfiniteScroll}
           className="flex gap-6 overflow-x-auto overflow-y-hidden w-full px-1 pb-4 scrollbar-none snap-x snap-mandatory"
         >
-          {projectsData.map((project, index) => (
+          {infiniteProjects.map((project, index) => (
             <div
               key={project.id}
               data-aos="fade-up"
@@ -133,7 +170,7 @@ const Projects = () => {
                   src={project.image}
                   alt={project.title}
                   loading="lazy"
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  className={`w-full h-full object-cover ${project.imagePosition || "object-center"} transition-transform duration-500 group-hover:scale-105`}
                 />
 
                 <div className="absolute inset-0 bg-linear-to-r from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
