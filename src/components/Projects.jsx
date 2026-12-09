@@ -3,6 +3,7 @@ import project1 from "../assets/project1.png";
 import project2 from "../assets/project2.jpg";
 import project3 from "../assets/project3.jpg";
 import project4 from "../assets/project4.png";
+import project5 from "../assets/project5.png";
 
 import { ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
@@ -47,6 +48,16 @@ const Projects = () => {
       imagePosition: "object-[center_70%]",
       github: "https://github.com/guruh2501/bioskop-app",
       demo: "https://bioskop-app-theta.vercel.app",
+    },
+    {
+      id: 5,
+      image: project5,
+      title: "Contact Management App",
+      desc: "A full-stack contact management application featuring CRUD functionality, allowing users to add, view, edit, and delete contact data with MongoDB as the database.",
+      tags: ["Node.js", "Express.js", "MongoDB", "EJS"],
+      imagePosition: "object-[center-left]",
+      github: "https://github.com/guruh2501/app-contact",
+      demo: "https://app-contact-beta.vercel.app/",
     },
   ];
 
